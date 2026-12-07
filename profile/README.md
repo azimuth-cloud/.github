@@ -14,6 +14,7 @@ Users can create workstations with web console and desktop access, [Slurm](https
   To work against a running deployment, follow the [OpenStack and Tilt development workflow](https://azimuth-config.readthedocs.io/en/stable/developing/).
 * **Find a component:** use the [repository map](#repositories) below.
 * **Operate Azimuth:** follow the [deployment and operations documentation](https://azimuth-config.readthedocs.io/en/stable/).
+* To report a vulnerability privately, follow the [security policy](https://github.com/azimuth-cloud/.github/blob/main/SECURITY.md).
 
 The main deployment setup uses OpenStack.
 There is also a [standalone mode](https://azimuth-config.readthedocs.io/en/stable/configuration/17-standalone-mode/) for running apps on an existing Kubernetes cluster with OpenID Connect authentication.
@@ -33,11 +34,13 @@ The [portal repository](https://github.com/azimuth-cloud/azimuth) contains the A
 | Cluster API addons | [cluster-api-addon-provider](https://github.com/azimuth-cloud/cluster-api-addon-provider) | Manages addons for Cluster API clusters. |
 | Cluster-as-a-Service | [azimuth-caas-operator](https://github.com/azimuth-cloud/azimuth-caas-operator) | Runs Ansible appliances to provision and configure platforms. |
 | Kubernetes apps | [azimuth-apps-operator](https://github.com/azimuth-cloud/azimuth-apps-operator) | Manages apps using App and AppTemplate resources, including in standalone mode. |
+| Application charts | [azimuth-charts](https://github.com/azimuth-cloud/azimuth-charts) | Packages apps such as JupyterHub and Argo CD for Azimuth. |
 | Platform access | [zenith](https://github.com/azimuth-cloud/zenith) | Exposes platform services through authenticated tunnels. |
 | Platform identity | [azimuth-identity-operator](https://github.com/azimuth-cloud/azimuth-identity-operator) | Manages platform identity integration. |
 | Platform scheduling | [azimuth-schedule-operator](https://github.com/azimuth-cloud/azimuth-schedule-operator) | Manages platform leases and expiry. |
 | Deployment and development setup | [azimuth-config](https://github.com/azimuth-cloud/azimuth-config) | Deployment configuration, docs and Tilt setup. |
 | Deployment playbooks | [ansible-collection-azimuth-ops](https://github.com/azimuth-cloud/ansible-collection-azimuth-ops) | Ansible roles and playbooks for deploying Azimuth and its dependencies. |
+| Machine images | [azimuth-images](https://github.com/azimuth-cloud/azimuth-images) | Builds the images used for Kubernetes nodes and appliances on OpenStack. |
 | User documentation | [azimuth-user-docs](https://github.com/azimuth-cloud/azimuth-user-docs) | Guides for Azimuth users. |
 
 ## Contents <!-- omit in toc -->
